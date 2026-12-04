@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Raw Materials//Reynoldstown Holiday Market//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reynoldstown-holiday-market-2026@enjoyrawmaterials.com
+DTSTAMP:20261203T000000Z
+DTSTART:20261213T160000Z
+DTEND:20261213T200000Z
+SUMMARY:Reynoldstown Holiday Market
+LOCATION:Lang-Carson Recreation Center\, 100 Flat Shoals Ave SE\, Atlanta\, GA 30316
+DESCRIPTION:Free admission. Local makers and free coffee and hot chocolate.
+URL:https://enjoyrawmaterials.com/holiday/
+END:VEVENT
+END:VCALENDAR
